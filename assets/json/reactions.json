@@ -1,0 +1,72 @@
+[
+  {
+    "atomicNumber": 1,
+    "name": "Hydrogen",
+    "symbol": "H",
+    "atomicMass": 1.008,
+    "category": "Non-metal",
+    "electronConfig": "1s1",
+    "period": 1,
+    "group": 1,
+    "meltingPoint": 14.01,
+    "boilingPoint": 20.28,
+    "summary": "Hydrogen is a chemical element with chemical symbol H and atomic number 1. With an atomic weight of 1.008, hydrogen is the lightest element on the periodic table.",
+    "hexColor": "#00F5FF"
+  },
+  {
+    "atomicNumber": 2,
+    "name": "Helium",
+    "symbol": "He",
+    "atomicMass": 4.0026,
+    "category": "Noble Gas",
+    "electronConfig": "1s2",
+    "period": 1,
+    "group": 18,
+    "meltingPoint": 0.95,
+    "boilingPoint": 4.22,
+    "summary": "Helium is a chemical element with symbol He and atomic number 2. It is a colorless, odorless, tasteless, non-toxic, inert, monatomic gas that heads the noble gas group in the periodic table.",
+    "hexColor": "#FF69B4"
+  },
+  {
+    "atomicNumber": 3,
+    "name": "Lithium",
+    "symbol": "Li",
+    "atomicMass": 6.94,
+    "category": "Alkali Metal",
+    "electronConfig": "[He] 2s1",
+    "period": 2,
+    "group": 1,
+    "meltingPoint": 453.69,
+    "boilingPoint": 1615,
+    "summary": "Lithium is a chemical element with the symbol Li and atomic number 3. It is a soft, silvery-white alkali metal. Under standard conditions, it is the lightest metal and the lightest solid element.",
+    "hexColor": "#FF4500"
+  },
+  {
+    "atomicNumber": 6,
+    "name": "Carbon",
+    "symbol": "C",
+    "atomicMass": 12.011,
+    "category": "Non-metal",
+    "electronConfig": "[He] 2s2 2p2",
+    "period": 2,
+    "group": 14,
+    "meltingPoint": 3823,
+    "boilingPoint": 4300,
+    "summary": "Carbon is a chemical element with symbol C and atomic number 6. It is nonmetallic and tetravalent—making four electrons available to form covalent chemical bonds.",
+    "hexColor": "#00F5FF"
+  },
+  {
+    "atomicNumber": 11,
+    "name": "Sodium",
+    "symbol": "Na",
+    "atomicMass": 22.99,
+    "category": "Alkali Metal",
+    "electronConfig": "[Ne] 3s1",
+    "period": 3,
+    "group": 1,
+    "meltingPoint": 370.87,
+    "boilingPoint": 1156,
+    "summary": "Sodium is a chemical element with symbol Na and atomic number 11. It is a soft, silvery-white, highly reactive metal.",
+    "hexColor": "#FF4500"
+  }
+]

@@ -1,0 +1,169 @@
+{
+  "chemicals": [
+    "HCl",
+    "NaOH",
+    "CuSO4",
+    "KI",
+    "Pb(NO3)2",
+    "NH4OH",
+    "FeCl3",
+    "KSCN",
+    "BaCl2",
+    "H2SO4",
+    "AgNO3",
+    "HNO3",
+    "KMnO4",
+    "FeSO4",
+    "Na2S",
+    "Al2(SO4)3",
+    "ZnSO4",
+    "CrCl3",
+    "Na2CO3"
+  ],
+  "reactions": [
+    {
+      "chemicalA": "HCl",
+      "chemicalB": "NaOH",
+      "solutionColor": "0x3390A4AE",
+      "pH": 7.0,
+      "hasPrecipitate": false,
+      "precipitateColor": "0x00000000",
+      "status": "ප්‍රතික්‍රියාව: HCl + NaOH → NaCl + H₂O\n(ප්‍රබල අම්ල-භෂ්ම උදාසීනකරණයකි. තාපදායක වන අතර සෑදෙන NaCl ද්‍රාවණය උදාසීන වේ! 🧪)"
+    },
+    {
+      "chemicalA": "CuSO4",
+      "chemicalB": "NaOH",
+      "solutionColor": "0x4D2196F3",
+      "pH": 11.5,
+      "hasPrecipitate": true,
+      "precipitateColor": "0xFF1E3A8A",
+      "status": "ප්‍රතික්‍රියාව: CuSO₄ + 2NaOH → Cu(OH)₂↓ + Na₂SO₄\n(Cu²⁺ කැටායනය හඳුනාගැනීම: පතුලට තද නිල් පැහැති තඹ(II) හයිඩ්‍රොක්සයිඩ් ජෙලටිනී අවක්ෂේපය සෑදේ! 💙)"
+    },
+    {
+      "chemicalA": "KI",
+      "chemicalB": "Pb(NO3)2",
+      "solutionColor": "0x33FFFFFF",
+      "pH": 6.5,
+      "hasPrecipitate": true,
+      "precipitateColor": "0xFFFFEB3B",
+      "status": "ප්‍රතික්‍රියාව: 2KI + Pb(NO₃)₂ → PbI₂↓ + 2KNO₃\n(Pb²⁺ හෝ I⁻ හඳුනාගැනීම: දීප්තිමත් රන්වන් කහ පැහැති Lead Iodide අවක්ෂේපය සෑදේ. රත් කර නිවීමේදී 'රන් වැස්ස' නිරීක්ෂණය කළ හැක! 💛)"
+    },
+    {
+      "chemicalA": "FeCl3",
+      "chemicalB": "KSCN",
+      "solutionColor": "0xFFFF1744",
+      "pH": 3.5,
+      "hasPrecipitate": false,
+      "precipitateColor": "0x00000000",
+      "status": "ප්‍රතික්‍රියාව: FeCl₃ + 3KSCN → [Fe(SCN)]³⁺ + 3KCl\n(Fe³⁺ කැටායනය හඳුනාගැනීම: අවක්ෂේපයක් නොසාදයි, නමුත් ලේ රතු පැහැති (Blood Red) සන්නායක සංකීර්ණ ද්‍රාවණයක් සාදයි! 🩸)"
+    },
+    {
+      "chemicalA": "BaCl2",
+      "chemicalB": "H2SO4",
+      "solutionColor": "0x33FFFFFF",
+      "pH": 1.2,
+      "hasPrecipitate": true,
+      "precipitateColor": "0xFFFFFFFF",
+      "status": "ප්‍රතික්‍රියාව: BaCl₂ + H₂SO₄ → BaSO₄↓ + 2HCl\n(SO₄²⁻ ඇනායනය හඳුනාගැනීම: තනුක HNO₃ වල පවා දිය නොවන සුදු පැහැති බේරියම් සල්ෆේට් බර අවක්ෂේපය සෑදේ! 🤍)"
+    },
+    {
+      "chemicalA": "AgNO3",
+      "chemicalB": "HCl",
+      "solutionColor": "0x33FFFFFF",
+      "pH": 1.5,
+      "hasPrecipitate": true,
+      "precipitateColor": "0xFFFAFAFA",
+      "status": "ප්‍රතික්‍රියාව: AgNO₃ + HCl → AgCl↓ + HNO₃\n(Cl⁻ ඇනායනය හඳුනාගැනීම: තනුක NH₄OH වල දියවන, නමුත් තනුක HNO₃ වල දිය නොවන සුදු පැහැති රිදී ක්ලෝරයිඩ් කැටිතිමය අවක්ෂේපය සෑදේ! 🌪️)"
+    },
+    {
+      "chemicalA": "CuSO4",
+      "chemicalB": "NH4OH",
+      "solutionColor": "0xFF0D47A1",
+      "pH": 10.0,
+      "hasPrecipitate": false,
+      "precipitateColor": "0x00000000",
+      "status": "ප්‍රතික්‍රියාව: CuSO₄ + 4NH₄OH → [Cu(NH₃)₄]²⁺ + 4H₂O + SO₄²⁻\n(NH₄OH ස්වල්පයක් දැමූ විට සෑදෙන නිල් අවක්ෂේපය, NH₄OH වැඩිපුර දැමූ විට දියවී, තද නිල් පැහැති (Deep Royal Blue) ද්‍රාවණයක් සාදයි! 💙)"
+    },
+    {
+      "chemicalA": "KMnO4",
+      "chemicalB": "FeSO4",
+      "solutionColor": "0x22FFFFFF",
+      "pH": 1.0,
+      "hasPrecipitate": false,
+      "precipitateColor": "0x00000000",
+      "status": "ප්‍රතික්‍රියාව: 2KMnO₄ + 10FeSO₄ + 8H₂SO₄ → K₂SO₄ + 2MnSO₄ + 5Fe₂(SO₄)₃ + 8H₂O\n(A/L රෙඩොක්ස් අනුමාපනය: KMnO₄ හි ඇති තද දූවිලි පැහැය/රෝස පැහැය, Fe²⁺ මඟින් Mn²⁺ බවට පත්වෙමින් සම්පූර්ණයෙන්ම වර්ණහීන වේ! 🧪)"
+    },
+    {
+      "chemicalA": "FeSO4",
+      "chemicalB": "NaOH",
+      "solutionColor": "0x3390A4AE",
+      "pH": 11.0,
+      "hasPrecipitate": true,
+      "precipitateColor": "0xFF4D7C0F",
+      "status": "ප්‍රතික්‍රියාව: FeSO₄ + 2NaOH → Fe(OH)₂↓ + Na₂SO₄\n(Fe²⁺ කැටායනය හඳුනාගැනීම: අපිරිසිදු කොළ පැහැති (Dirty Green) අවක්ෂේපයක් සාදයි. වාතයට නිරාවරණය වූ විට මෙය දුඹුරු පැහැයට හැරේ! 🍏)"
+    },
+    {
+      "chemicalA": "FeCl3",
+      "chemicalB": "NaOH",
+      "solutionColor": "0x33FFFFFF",
+      "pH": 12.0,
+      "hasPrecipitate": true,
+      "precipitateColor": "0xFFB45309",
+      "status": "ප්‍රතික්‍රියාව: FeCl₃ + 3NaOH → Fe(OH)₃↓ + 3NaCl\n(Fe³⁺ කැටායනය හඳුනාගැනීම: රතු-දුඹුරු පැහැති (Reddish Brown) ප්‍රවේගවත් අවක්ෂේපයක් පතුලට තැන්පත් වේ! 🪵)"
+    },
+    {
+      "chemicalA": "Pb(NO3)2",
+      "chemicalB": "HCl",
+      "solutionColor": "0x22FFFFFF",
+      "pH": 2.0,
+      "hasPrecipitate": true,
+      "precipitateColor": "0xFFF8FAFC",
+      "status": "ප්‍රතික්‍රියාව: Pb(NO₃)₂ + 2HCl → PbCl₂↓ + 2HNO₃\n(I කාණ්ඩයේ කැටායන පරීක්ෂාව: සුදු පැහැති PbCl₂ අවක්ෂේපය සෑදේ. මෙය උණුසුම් ජලයේ දියවන අතර සිසිල් කළ විට නැවත ස්ඵටික වේ! 🤍)"
+    },
+    {
+      "chemicalA": "Pb(NO3)2",
+      "chemicalB": "Na2S",
+      "solutionColor": "0x22FFFFFF",
+      "pH": 6.0,
+      "hasPrecipitate": true,
+      "precipitateColor": "0xFF111827",
+      "status": "ප්‍රතික්‍රියාව: Pb(NO₃)₂ + Na₂S → PbS↓ + 2NaNO₃\n(S²⁻ හෝ Pb²⁺ පරීක්ෂාව: කළු පැහැති ලෙඩ් සල්ෆයිඩ් අවක්ෂේපය සෑදේ! 🖤)"
+    },
+    {
+      "chemicalA": "Al2(SO4)3",
+      "chemicalB": "NaOH",
+      "solutionColor": "0x22FFFFFF",
+      "pH": 13.0,
+      "hasPrecipitate": false,
+      "precipitateColor": "0x00000000",
+      "status": "ප්‍රතික්‍රියාව: Al³⁺ + 3OH⁻ → Al(OH)₃↓ , වැඩිපුර NaOH සමඟ: Al(OH)₃ + OH⁻ → [Al(OH)₄]⁻\n(Al³⁺ පරීක්ෂාව: මුලින් සෑදෙන සුදු ජෙලටිනී අවක්ෂේපය, වැඩිපුර NaOH දැමූ විට ද්‍රාව්‍ය ඇලුමිනේට් සංකීර්ණයක් සාදමින් සම්පූර්ණයෙන්ම දිය වේ! 🧪)"
+    },
+    {
+      "chemicalA": "ZnSO4",
+      "chemicalB": "Na2S",
+      "solutionColor": "0x22FFFFFF",
+      "pH": 5.5,
+      "hasPrecipitate": true,
+      "precipitateColor": "0xFFF1F5F9",
+      "status": "ප්‍රතික්‍රියාව: ZnSO₄ + Na₂S → ZnS↓ + Na₂SO₄\n(Zn²⁺ පරීක්ෂාව: අකාබනික විශ්ලේෂණයේ සෑදෙන එකම සුදු පැහැති සල්ෆයිඩ් අවක්ෂේපය වන සින්ක් සල්ෆයිඩ් සෑදේ! 🤍)"
+    },
+    {
+      "chemicalA": "CrCl3",
+      "chemicalB": "NaOH",
+      "solutionColor": "0x334CAF50",
+      "pH": 12.5,
+      "hasPrecipitate": true,
+      "precipitateColor": "0xFF15803D",
+      "status": "ප්‍රතික්‍රියාව: CrCl₃ + 3NaOH → Cr(OH)₃↓ + 3NaCl\n(Cr³⁺ පරීක්ෂාව: කොළ පැහැති ක්‍රෝමියම්(III) හයිඩ්‍රොක්සයිඩ් අවක්ෂේපය සෑදේ. වැඩිපුර NaOH දැමූ විට මෙය ද තද කොළ පැහැති [Cr(OH)₄]⁻ සාදමින් දිය වේ! 💚)"
+    },
+    {
+      "chemicalA": "Na2CO3",
+      "chemicalB": "HCl",
+      "solutionColor": "0x33FFFFFF",
+      "pH": 4.0,
+      "hasPrecipitate": false,
+      "precipitateColor": "0x00000000",
+      "status": "ප්‍රතික්‍රියාව: Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂↑\n(CO₃²⁻ ඇනායනය හඳුනාගැනීම: වර්ණහීන, ගන්ධහීන CO₂ වායුව වේගවත් බුබුලනයක් (Effervescence) සමඟ පිටවේ. මෙය හුණුදිය කිරි පැහැ කරයි! 💨)"
+    }
+  ]
+}
